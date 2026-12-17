@@ -1120,8 +1120,10 @@ export const TheGirlWithTheLoudingVoice = () => (
           Now, coming back to why I was hesitant about writing this recap – at some point, I began to see
           parts of myself in Adunni, particularly in how determined she remained despite all the curveballs
           life threw at her, while still managing to be so witty and funny (I don’t consider myself funny
-          though, quite the contrary). In some of the other characters, I could also recognise people who
-          are in my life or have played a role in it.
+          though, quite the contrary). I’m aware that this sounds quite generic, and that’s intentional
+          because everyone gets thrown curveballs in life, right? But anything deeper than this and I’d be
+          spilling a little too much of my personal business. In some of the other characters, I could also
+          recognise people who are currently in my life or have played a role in it.
         </p>
         <p>
           Perhaps one of the biggest things the book made me realise is how much I’ve lost my flair for
