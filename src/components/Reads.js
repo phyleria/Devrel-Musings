@@ -6,14 +6,14 @@ const books = [
   {
     title: "Homegoing",
     author: "Yaa Gyasi",
-    rating: "⭐⭐⭐⭐",
+    rating: 4,
     image: process.env.PUBLIC_URL + "/assets/Homegoing.jpeg",
     url: "/reads/homegoing",
   },
   {
     title: "Things Fall Apart",
     author: "Chinua Achebe",
-    rating: "⭐⭐⭐",
+    rating: 3,
     image: process.env.PUBLIC_URL + "/assets/Things Fall Apart.jpeg",
     url: "/reads/things-fall-apart",
   },
@@ -21,25 +21,39 @@ const books = [
    {
     title: "Every Day is for the Thief",
     author: "Teju Cole",
-    rating: "⭐⭐⭐⭐",
+    rating: 4,
     image: process.env.PUBLIC_URL + "/assets/Everyday is for the thief.jpg",
     url: "/reads/every-day-is-for-the-thief",
   },
   {
     title: "Frontier Madness",
     author: "PK Ngunyi",
-    rating: "⭐⭐⭐⭐⭐",
+    rating: 5,
     image: process.env.PUBLIC_URL + "/assets/Frontiermadness.png",
     url: "/reads/frontier-madness",
   },
   {
     title: "The Girl with the Louding Voice",
     author: "Abi Daré",
-    rating: "⭐⭐⭐⭐⭐",
+    rating: 3,
     image: process.env.PUBLIC_URL + "/assets/TheGirlWithTheLoudingVoice.jpg",
     url: "/reads/the-girl-with-the-louding-voice",
   },
 ];
+
+function Rating({ value }) {
+  return (
+    <div className="flex gap-1 mt-2 text-[var(--rust)]" role="img" aria-label={`${value} out of 5 stars`}>
+      {[1, 2, 3, 4, 5].map(point => (
+        <svg key={point} width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"
+          fill={point <= value ? "currentColor" : "none"}
+          stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
+          <path d="M12 2 15 8.5 22 9.5 17 14.5 18.2 21.5 12 18 5.8 21.5 7 14.5 2 9.5 9 8.5Z" />
+        </svg>
+      ))}
+    </div>
+  );
+}
 
 const Reads = () => {
   return (
@@ -100,7 +114,7 @@ const Reads = () => {
               <div className="p-4 bg-[#f6f4ef]">
                 <h3 className="font-bold text-lg">{book.title}</h3>
                 <p className="text-sm text-gray-500">{book.author}</p>
-                <p className="text-sm text-gray-600 mt-1"> {book.rating}</p>
+                <Rating value={book.rating} />
               </div>
             </div>
           ))}

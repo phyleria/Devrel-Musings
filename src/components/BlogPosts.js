@@ -1143,6 +1143,12 @@ export const TheGirlWithTheLoudingVoice = () => (
           that I used to really love when I was younger because it reminded me to help others and to be
           intentional about doing so.
         </p>
+        <p>
+          I’ll be looking for the sequel, <em>And So I Roar</em>. And in some random epiphany, I have a
+          feeling that by the time I’m writing the recap for that one, I’ll have a personal resolution
+          that I can openly talk about – one that is currently still in the works.
+        </p>
+        <p>So till then? :)</p>
       </div>
     </div>
   </BlogLayout>

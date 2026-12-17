@@ -30,7 +30,7 @@ const Home = () => {
             {/* Left side - About Me Content */}
             <div className="flex flex-col justify-start flex-1 order-2 md:order-1">
               <h1 className="text-lg md:text-3xl font-bold text-gray-900 mb-2">
-                Hi, I'm Phylis 👋🏽
+                Hi, I'm Phylis <span>👋🏽</span>
               </h1>
               <p className="text-sm text-gray-700 leading-relaxed mb-2">
                 • I love doing a lot of things, and someone I look up to once asked me, "Why not just master one?" But I think I have the time, so why not? (At least for now 😂).
@@ -42,12 +42,12 @@ const Home = () => {
                 • Before VC, I spent  three years in Developer Relations and it shaped how I think about communities, ecosystems, and 
                 building products people genuinely love.
                 <br/><br/>
-                • If you would like to know what I think of during random times of the day, check my <u>Musings</u> page. 
+                • If you would like to know what I think of during random times of the day, check my <a href="/musings"><u>Musings</u></a> page. 
                 <br/><br/>
                 • I love music!!! I honestly don't think I say it enough. Anyway, I write and play when I have bursts of creativity 
-                (which seemed a lot more before adulting hit me). You'll find some of the recordings in the <u>Music</u> page.
+                (which seemed a lot more before adulting hit me). You'll find some of the recordings in the <a href="/music"><u>Music</u></a> page.
                 <br/><br/>
-                • I also love reading, check out <u>My Reads</u> page for reviews!
+                • I also love reading, check out <a href="/reads"><u>My Reads</u></a> page for reviews!
                 <br/><br/>
                 • More than anything, I love writing, and one day, I'd love to retire as a writer, documenting different cultures. 
                 I want to start with the Luo culture, then learn more about the Mali Empire. After that, who knows?
@@ -55,22 +55,33 @@ const Home = () => {
             </div>
           </div>
 
-          <section className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-            <div>
-              <h4 className="text-xl font-semibold ml-1 mb-4">Socials</h4>
-              <div className="flex items-center space-x-10 ml-1 mb-4">
-                <a href="https://www.linkedin.com/in/phylis-atieno-ab7826182/" target="_blank" rel="noopener noreferrer">
-                  <FontAwesomeIcon icon={faLinkedin} size="3x" />
-                </a>
-                <a href="https://www.instagram.com/___leria_____/" target="_blank" rel="noopener noreferrer">
-                  <FontAwesomeIcon icon={faInstagram} size="3x" />
-                </a>
-                <a href="https://github.com/phyleria" target="_blank" rel="noopener noreferrer">
-                  <FontAwesomeIcon icon={faGithub} size="3x" />
-                </a>
-              </div>
-            </div>
-          </section>
+          <section className="social">
+        <h2>Socials</h2>
+        <a
+          aria-label="linkedin"
+          href="https://www.linkedin.com/in/phylis-atieno-ab7826182/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <FontAwesomeIcon icon={faLinkedin} />
+        </a>
+        <a
+          aria-label="instagram"
+          href="https://www.instagram.com/___leria_____/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <FontAwesomeIcon icon={faInstagram} />
+        </a>
+        <a
+          aria-label="github"
+          href="https://github.com/phyleria"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <FontAwesomeIcon icon={faGithub} />
+        </a>
+      </section>
         </main>
       </div>
     </div>

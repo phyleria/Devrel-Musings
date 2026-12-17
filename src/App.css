@@ -1,38 +1,207 @@
-.App {
-  text-align: center;
+@font-face {
+  font-family: Lora;
+  src: url("./fonts/lora.woff2");
+  font-weight: 400 700;
+  font-display: swap;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+@font-face {
+  font-family: DM;
+  src: url("./fonts/dm-sans.woff2");
+  font-weight: 100 900;
+  font-display: swap;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+:root {
+  --paper: #faf7f0;
+  --ink: #302820;
+  --rust: #9d4327;
+  --line: #ded6c8;
+  --serif: Lora, Georgia, serif;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+body,
+header.font-sans {
+  font-family: DM, sans-serif;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+header a[href="/reads"] button,
+.music button.bg-orange-500 {
+  background: var(--rust);
   color: white;
+  border-color: var(--rust);
 }
-
-.App-link {
-  color: #61dafb;
+header a[href="/reads"] button:hover,
+.music button.bg-orange-500:hover {
+  background: #75351e;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.Home main p a,
+.reading article a {
+  color: var(--rust);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.Home h1,
+.reading article h1:first-child {
+  font: 500 clamp(44px, 5.7vw, 78px)/1.14 var(--serif);
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.Home h1 {
+  font-weight: 650;
+  font-size: clamp(26px, 7.6vw, 76px);
+  margin-bottom: 24px;
+}
+.Home h1 span {
+  font-size: 0.72em;
+}
+.social,
+.tools,
+.neighbors {
+  display: flex;
+  align-items: center;
+}
+.social {
+  flex-wrap: wrap;
+  color: var(--ink);
+}
+.social a:hover,
+.neighbors a:hover {
+  color: var(--rust);
+}
+.tools,
+.neighbors {
+  justify-content: space-between;
+}
+.post-page {
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  font-size: 17px;
+  line-height: 1.7;
+}
+.reading {
+  padding-bottom: 88px;
+}
+::selection {
+  background: #efd0b8;
+  color: #2b211b;
+}
+:focus-visible {
+  outline: 3px solid var(--rust);
+  outline-offset: 5px;
+}
+.social {
+  margin-top: 32px;
+  gap: 14px;
+}
+.social h2 {
+  font: 500 27px var(--serif);
+  margin-right: 15px;
+}
+.social a,
+.tools button {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 21px;
+}
+.reading {
+  width: min(700px, 88%);
+  margin: auto;
+  overflow-wrap: anywhere;
+}
+.reading progress {
+  position: fixed;
+  z-index: 11;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: var(--rust);
+}
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+progress::-webkit-progress-value {
+  background: var(--rust);
+}
+progress::-moz-progress-bar {
+  background: var(--rust);
+}
+.tools {
+  padding: 36px 0;
+  color: var(--rust);
+  font-weight: 550;
+  font-size: 15px;
+}
+.reading article > div {
+  padding: 0;
+  margin: 0;
+  background: none;
+  box-shadow: none;
+}
+.reading article h1:first-child {
+  font-size: clamp(37px, 4.5vw, 57px);
+  margin: 0 0 32px;
+}
+.reading article .text-lg {
+  color: #40382f;
+  font: 400 clamp(18px, 1.6vw, 20px)/1.85 var(--serif);
+}
+.reading article hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.reading iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+}
+.reading article img {
+  height: auto;
+  max-width: 100%;
+}
+.neighbors {
+  align-items: flex-start;
+  gap: 24px;
+  margin-top: 60px;
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+  color: var(--rust);
+  font: 500 18px/1.5 var(--serif);
+}
+.neighbors a {
+  max-width: 48%;
+}
+.neighbors [rel="next"] {
+  margin-left: auto;
+  text-align: right;
+}
+@media (max-width: 780px) {
+  .tools {
+    padding: 22px 0;
   }
-  to {
-    transform: rotate(360deg);
+  .post-page header nav,
+  .post-page header nav div {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+@media (max-width: 480px) {
+  .Home main {
+    padding-inline: 6px;
+  }
+  .social {
+    gap: 8px;
+  }
+  .social h2 {
+    margin-right: 0;
+    font-size: 22px;
   }
 }
