@@ -33,7 +33,7 @@ const Home = () => {
                 Hi, I'm Phylis <span>👋🏽</span>
               </h1>
               <p className="text-sm text-gray-700 leading-relaxed mb-2">
-                • I love doing a lot of things, and someone I look up to once asked me, "Why not just master one?" But I think I have the time, so why not? (At least for now 😂).
+                • I love doing a lot of things, and someone I look up to once asked me, "Why not just master one?" But I think I have the time, so why not? (At least for now 😂)
                 <br/><br/>
                 • I currently work in venture capital, focusing on pre-seed and seed investments in African financial infrastructure - cool word for fintech :)
                 <br/><br/>

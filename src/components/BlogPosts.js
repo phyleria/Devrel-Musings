@@ -1151,6 +1151,17 @@ export const TheGirlWithTheLoudingVoice = () => (
           that I can openly talk about – one that is currently still in the works.
         </p>
         <p>So till then? :)</p>
+        <p>
+          <strong>Bonus:</strong> So, I just got off a one-on-one with my managing partner, and at some
+          point, I was showing her examples of the kinds of books I’ve been reading lately. As it happened,
+          <em> The Girl with the Louding Voice</em> was on my table, so I held it up to show her. She
+          immediately got excited because, as it turns out, she loved the book too! We started exchanging
+          our thoughts on it, and that spiralled into a conversation that ended two hours later. :)
+        </p>
+        <p>
+          She’s also completely sold me on <em>And So I Roar</em>, so I’ll definitely be getting my hands
+          on it sooner than I had planned. Wink wink.
+        </p>
       </div>
     </div>
   </BlogLayout>
