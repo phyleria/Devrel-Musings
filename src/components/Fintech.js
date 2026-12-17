@@ -1,9 +1,9 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 import "../App.css";
 
-const articles = [
+const devRelArchive = [
   {
     title: "My Learnings and Strategies in Building Better Developer Experience",
     category: "DevRel",
@@ -16,7 +16,7 @@ const articles = [
     image: "https://live.staticflickr.com/65535/53821169042_0d76621f0b_z.jpg",
     url: "/blog/OF",
   },
-   {
+  {
     title: "Iterating on Developer Experience",
     category: "DevRel",
     image: process.env.PUBLIC_URL + "/assets/IteratingDX.jpg",
@@ -25,6 +25,7 @@ const articles = [
 ];
 
 const Fintech = () => {
+  const { hash } = useLocation();
   return (
     <div className="fintech">
       <div className="max-w-5xl mx-auto p-5 bg-[#f6f4ef] mt-5 mb-20 rounded-lg shadow-lg">
@@ -65,28 +66,24 @@ const Fintech = () => {
             Here, I share what I’m learning about fintech, drawing from my work, conversations and research across the industry.{" "}
           </p>
         </section>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
-          {articles.map((article, index) => (
-            <div
-              key={index}
-              className="border rounded-lg overflow-hidden shadow-lg"
-            >
-              <Link to={article.url}>
-                <img
-                  src={article.image}
-                  alt={article.title}
-                  className="w-full h-48 object-cover"
-                />
-              </Link>
-              <div className="p-4 bg-[#f6f4ef]">
-                <h3 className="font-bold text-lg">{article.title}</h3>
-                {article.category && (
-                  <p className="text-sm text-gray-600">{article.category}</p>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
+        <details id="devrel" open={hash === "#devrel"} className="border-t border-[var(--line)] mx-4">
+          <summary className="cursor-pointer py-5 text-xl font-semibold text-[var(--rust)]">
+            DevRel Archives ({devRelArchive.length})
+          </summary>
+          <ul className="divide-y divide-[var(--line)]">
+            {devRelArchive.map((article) => (
+              <li key={article.url}>
+                <Link to={article.url} className="flex items-center gap-4 py-4 hover:text-[var(--rust)]">
+                  <img src={article.image} alt="" loading="lazy" className="w-16 h-16 rounded object-cover shrink-0" />
+                  <div>
+                    <h3 className="font-bold text-lg">{article.title}</h3>
+                    <p className="text-sm text-gray-600">{article.category}</p>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
       </div>
     </div>
   );

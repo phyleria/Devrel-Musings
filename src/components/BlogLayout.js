@@ -6,11 +6,11 @@ import pages from "../pages.json";
 function sectionFor(pathname) {
   const path = pathname.toLowerCase().replace(/\/$/, "");
   if (path.startsWith("/reads/")) return "/reads";
-  const fintech = ["/blog/dx", "/blog/of", "/blog/iteratingdx"];
+  const devRelArchive = ["/blog/dx", "/blog/of", "/blog/iteratingdx"];
   return [path, ...(pages[path]?.aliases || [])].some((url) =>
-    fintech.includes(url.toLowerCase()),
+    devRelArchive.includes(url.toLowerCase()),
   )
-    ? "/fintech"
+    ? "/fintech#devrel"
     : "/musings";
 }
 
@@ -77,7 +77,7 @@ export default function BlogLayout({ children }) {
       <main className="reading">
         <progress ref={progress} aria-label="Reading progress" max="1" />
         <div className="tools" data-ui="">
-          <Link to={section}>← Back to all posts</Link>
+          <Link to={section}>← Back to {section === "/fintech#devrel" ? "DevRel Archives" : "all posts"}</Link>
           <button
             aria-label={copied ? "Copied" : "Copy link"}
             title={copied ? "Copied" : "Copy link"}
