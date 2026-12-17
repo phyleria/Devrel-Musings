@@ -14,6 +14,7 @@ const template = fs.readFileSync(path.join(build, "index.html"), "utf8");
 
 for (const [pathname, page] of Object.entries(pages)) {
   fs.accessSync(path.join(build, page.image));
+  if (page.shareImage) fs.accessSync(path.join(build, page.shareImage));
   renderToStaticMarkup(React.createElement(PageHead, { pathname }));
   const { title, link, meta } = Helmet.renderStatic();
   const html = template.replace("</head>", () => `${title}${link}${meta}</head>`);

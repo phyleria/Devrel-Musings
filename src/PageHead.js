@@ -15,7 +15,7 @@ function PageHead({ pathname }) {
   const page = pages[path];
   const origin = process.env.REACT_APP_SITE_URL || "https://phylis-atieno.vercel.app";
   const url = new URL(path, origin).href;
-  const image = new URL(page.image, origin).href;
+  const image = new URL(page.shareImage || page.image, origin).href;
   const title = path === "/" ? page.title : page.title + " | Phylis Atieno";
 
   return React.createElement(Helmet, {
@@ -33,6 +33,11 @@ function PageHead({ pathname }) {
       { property: "og:url", content: url },
       { property: "og:title", content: title },
       { property: "og:image", content: image },
+      ...(page.shareImage ? [
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "630" },
+        { property: "og:image:alt", content: page.title },
+      ] : []),
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:image", content: image },

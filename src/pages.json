@@ -102,31 +102,36 @@
     "title": "Homegoing",
     "description": "Reading Yaa Gyasi’s Homegoing made me question what I know about history and sit with different versions of the same story.",
     "image": "/covers/homegoing.jpg",
-    "article": true
+    "article": true,
+    "shareImage": "/share/reads/homegoing.jpg"
   },
   "/reads/things-fall-apart": {
     "title": "Things Fall Apart",
     "description": "My reflections on Chinua Achebe’s Things Fall Apart, Okonkwo and the changes that come to Umuofia.",
     "image": "/covers/things-fall-apart.jpg",
-    "article": true
+    "article": true,
+    "shareImage": "/share/reads/things-fall-apart.jpg"
   },
   "/reads/every-day-is-for-the-thief": {
     "title": "Every Day is for the Thief",
     "description": "Teju Cole’s portrait of Lagos took me back to childhood reading and made me think about the cost of refusing to take part in corruption.",
     "image": "/covers/every-day-is-for-the-thief.jpg",
-    "article": true
+    "article": true,
+    "shareImage": "/share/reads/every-day-is-for-the-thief.jpg"
   },
   "/reads/frontier-madness": {
     "title": "Frontier Madness",
     "description": "Reading PK Ngunyi’s Frontier Madness, I tried to trace the threads connecting the Nyandarua Mountains, colonialism and the idea of paradise.",
     "image": "/covers/frontier-madness.jpg",
-    "article": true
+    "article": true,
+    "shareImage": "/share/reads/frontier-madness.jpg"
   },
   "/reads/the-girl-with-the-louding-voice": {
     "title": "The Girl with the Louding Voice",
     "description": "Adunni’s determination in Abi Daré’s novel made me revisit the dreams I’d put on hold and think about how I show up for others.",
     "image": "/covers/the-girl-with-the-louding-voice.jpg",
-    "article": true
+    "article": true,
+    "shareImage": "/share/reads/the-girl-with-the-louding-voice.jpg"
   },
   "/blog/my-learnings-and-strategies-in-building-better-developer-experience": {
     "title": "My Learnings and Strategies in Building Better Developer Experience",
