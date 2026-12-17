@@ -22,17 +22,19 @@ function PageHead({ pathname }) {
     title,
     link: [{ rel: "canonical", href: url }],
     meta: [
-      { name: "description", content: page.description },
+      ...(page.article ? [] : [
+        { name: "description", content: page.description },
+        { property: "og:description", content: page.description },
+        { name: "twitter:description", content: page.description },
+      ]),
       { name: "author", content: "Phylis Atieno" },
       { property: "og:site_name", content: "Phylis Atieno" },
       { property: "og:type", content: page.article ? "article" : "website" },
       { property: "og:url", content: url },
       { property: "og:title", content: title },
-      { property: "og:description", content: page.description },
       { property: "og:image", content: image },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
-      { name: "twitter:description", content: page.description },
       { name: "twitter:image", content: image },
     ],
   });
