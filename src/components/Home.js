@@ -12,7 +12,7 @@ const Home = () => {
             <a href="/" className="text-2xl font-bold mr-0 md:mr-20">Me</a>
             <nav>
               <ul className="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-14 text-lg w-full md:w-auto md:ml-10">
-                <li><a href="/devrel" className="hover:text-gray-600">Learnings from DevRel</a></li>
+                <li><a href="/fintech" className="hover:text-gray-600">Moving Thoughts on Fintech</a></li>
                 <li><a href="/musings" className="hover:text-gray-600">Musings</a></li>
                 <li><a href="/music" className="hover:text-gray-600">Music</a></li>
               </ul>
@@ -39,8 +39,8 @@ const Home = () => {
                 <br/><br/>
                 • I write deep dives on my Medium account about VC, startups, Africa's financial landscape and you can read them <a href="https://medium.com/@atienophyllis" target="_blank" rel="noopener noreferrer"><u>here</u></a>.
                 <br/><br/>
-                • Before VC, I spent  three years in Developer Relations. It shaped how I think about communities, ecosystems, and 
-                building products people genuinely love. You can find some of those experiences in the <u>Learnings from DevRel</u> section.
+                • Before VC, I spent  three years in Developer Relations and it shaped how I think about communities, ecosystems, and 
+                building products people genuinely love.
                 <br/><br/>
                 • If you would like to know what I think of during random times of the day, check my <u>Musings</u> page. 
                 <br/><br/>

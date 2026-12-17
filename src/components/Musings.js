@@ -13,7 +13,7 @@ const articles = [
     title: "What is the Cost of Education for a Samburu Girl?",
     category: "",
     image: process.env.PUBLIC_URL + "/assets/samburu.jpg",
-    url: "/blog/what-is-the-cost-of-education-for-a-samburu-girl?",
+    url: "/blog/what-is-the-cost-of-education-for-a-samburu-girl",
   },
   {
     title: "I’m There – The Story Behind the Song",
@@ -72,8 +72,8 @@ const Musings = () => {
             <nav>
               <ul className="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-14 text-lg w-full md:w-auto md:ml-10">
                 <li>
-                  <a href="/devrel" className="hover:text-gray-600">
-                    Learnings from DevRel
+                  <a href="/fintech" className="hover:text-gray-600">
+                    Moving Thoughts on Fintech
                   </a>
                 </li>
                 <li>

@@ -1,0 +1,158 @@
+{
+  "/": {
+    "title": "Phylis Atieno",
+    "description": "I write about faith, venture capital, fintech in Africa and the books I read. You’ll also find my music here.",
+    "image": "/share/phylis.jpg"
+  },
+  "/musings": {
+    "title": "Musings",
+    "description": "Personal essays on faith, work, education and the questions I keep coming back to.",
+    "image": "/share/phylis.jpg",
+    "aliases": [
+      "/Musings"
+    ]
+  },
+  "/reads": {
+    "title": "Reads",
+    "description": "My book recaps, the characters I recognise and the questions that stay with me after the last page.",
+    "image": "/share/phylis.jpg",
+    "aliases": [
+      "/Reads"
+    ]
+  },
+  "/music": {
+    "title": "Music",
+    "description": "Listen to my songs and watch my music videos.",
+    "image": "/share/phylis.jpg",
+    "aliases": [
+      "/Music"
+    ]
+  },
+  "/fintech": {
+    "title": "Moving Thoughts on Fintech",
+    "description": "Writing about developer experience, open source and financial communities.",
+    "image": "/share/phylis.jpg"
+  },
+  "/ArticlesGrid": {
+    "title": "Articles",
+    "description": "Browse the collection of articles and guides.",
+    "image": "/share/phylis.jpg"
+  },
+  "/blog/faith-changes": {
+    "title": "Faith Changes",
+    "description": "As I get older, why is it harder to make time for God? I look back at the everyday habits that once kept me close to Him.",
+    "image": "/share/faith-changes.jpg",
+    "article": true
+  },
+  "/blog/what-is-the-cost-of-education-for-a-samburu-girl": {
+    "title": "What is the Cost of Education for a Samburu Girl?",
+    "description": "Stories from Samburu Girls Foundation, where girls rebuild their futures through education.",
+    "image": "/share/what-is-the-cost-of-education-for-a-samburu-girl.jpg",
+    "article": true,
+    "aliases": [
+      "/blog/SamburuGirls"
+    ]
+  },
+  "/blog/im-there-the-story-behind-the-song": {
+    "title": "I’m There – The Story Behind the Song",
+    "description": "A conversation with friends left me questioning my faith. Here’s how that moment of doubt found its way into a song.",
+    "image": "/share/im-there-the-story-behind-the-song.jpg",
+    "article": true
+  },
+  "/blog/firsts-a-2024-recap": {
+    "title": "Firsts (A 2024 Recap)",
+    "description": "Looking back at the things I did for the first time in 2024 and what I learnt along the way.",
+    "image": "/share/firsts-a-2024-recap.jpg",
+    "article": true
+  },
+  "/blog/who-decides-what-gets-funded-in-africa": {
+    "title": "Who Decides What Gets Funded in Africa?",
+    "description": "A debate about Terrahaptix made me question how geopolitics shapes which African founders get funded.",
+    "image": "/share/who-decides-what-gets-funded-in-africa.jpg",
+    "article": true
+  },
+  "/blog/to-those-who-pray-for-us": {
+    "title": "To Those Who Pray For Us",
+    "description": "A reflection on the people who pray for us and the quiet ways their prayers carry us.",
+    "image": "/share/to-those-who-pray-for-us.jpg",
+    "article": true,
+    "aliases": [
+      "/blog/Prayed"
+    ]
+  },
+  "/blog/julie-julia-and-me": {
+    "title": "Julie, Julia and Me",
+    "description": "Watching Julie & Julia got me thinking about changing careers, moving into venture capital and other people’s expectations.",
+    "image": "/share/julie-julia-and-me.jpg",
+    "article": true
+  },
+  "/blog/what-does-feeling-alive-mean": {
+    "title": "What Does Feeling Alive Mean?",
+    "description": "Listening to Mon Rovîa made me wonder what I miss about the music I used to listen to and how it fits with my faith.",
+    "image": "/share/what-does-feeling-alive-mean.jpg",
+    "article": true
+  },
+  "/blog/God-knows-what-He-is-doing-like-mad": {
+    "title": "God Knows What He Is Doing Like Mad",
+    "description": "After two job rejections, I had to rethink what I wanted from my career and what it meant to trust God.",
+    "image": "/share/God-knows-what-He-is-doing-like-mad.jpg",
+    "article": true
+  },
+  "/reads/homegoing": {
+    "title": "Homegoing",
+    "description": "Reading Yaa Gyasi’s Homegoing made me question what I know about history and sit with different versions of the same story.",
+    "image": "/share/homegoing.jpg",
+    "article": true
+  },
+  "/reads/things-fall-apart": {
+    "title": "Things Fall Apart",
+    "description": "My reflections on Chinua Achebe’s Things Fall Apart, Okonkwo and the changes that come to Umuofia.",
+    "image": "/share/things-fall-apart.jpg",
+    "article": true
+  },
+  "/reads/every-day-is-for-the-thief": {
+    "title": "Every Day is for the Thief",
+    "description": "Teju Cole’s portrait of Lagos took me back to childhood reading and made me think about the cost of refusing to take part in corruption.",
+    "image": "/share/every-day-is-for-the-thief.jpg",
+    "article": true
+  },
+  "/reads/frontier-madness": {
+    "title": "Frontier Madness",
+    "description": "Reading PK Ngunyi’s Frontier Madness, I tried to trace the threads connecting the Nyandarua Mountains, colonialism and the idea of paradise.",
+    "image": "/share/frontier-madness.jpg",
+    "article": true
+  },
+  "/reads/the-girl-with-the-louding-voice": {
+    "title": "The Girl with the Louding Voice",
+    "description": "Adunni’s determination in Abi Daré’s novel made me revisit the dreams I’d put on hold and think about how I show up for others.",
+    "image": "/share/the-girl-with-the-louding-voice.jpg",
+    "article": true
+  },
+  "/blog/my-learnings-and-strategies-in-building-better-developer-experience": {
+    "title": "My Learnings and Strategies in Building Better Developer Experience",
+    "description": "What I learnt working in developer relations and how I approach making products easier for developers to use.",
+    "image": "/share/DX.jpg",
+    "article": true,
+    "aliases": [
+      "/blog/DX"
+    ]
+  },
+  "/blog/empowering-financial-communities-through-open-source-readiness": {
+    "title": "Empowering Financial Communities Through Open-Source Readiness",
+    "description": "How financial communities can prepare to work in the open and make it easier for contributors to get involved.",
+    "image": "/share/phylis.jpg",
+    "article": true,
+    "aliases": [
+      "/blog/OF"
+    ]
+  },
+  "/blog/iterating-on-developer-experience": {
+    "title": "Iterating on Developer Experience",
+    "description": "How to keep improving developer experience by listening to developers and learning from their feedback.",
+    "image": "/share/IteratingDX.jpg",
+    "article": true,
+    "aliases": [
+      "/blog/IteratingDX"
+    ]
+  }
+}

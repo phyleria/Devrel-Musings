@@ -1,5 +1,4 @@
 import React from "react";
-import { Helmet } from 'react-helmet';
 import BlogLayout from "./BlogLayout";
 
 
@@ -294,25 +293,6 @@ export const OF = () => (
 export const SamburuGirls = () => (
     <BlogLayout>
 
-  <>
-    <Helmet>
-      <title>What is the Cost of Education for a Samburu Girl?</title>
-      <meta name="description" content="Stories from Samburu Girls Foundation, where rescued girls rebuild their futures through education." />
-
-      {/* Open Graph / Facebook */}
-      <meta property="og:type" content="article" />
-      <meta property="og:url" content="https://phylis.me/blog/SamburuGirls" />
-      <meta property="og:title" content="What is the Cost of Education for a Samburu Girl?" />
-      <meta property="og:description" content="Stories from Samburu Girls Foundation, where rescued girls rebuild their futures through education." />
-      <meta property="og:image" content="https://phylis.me/assets/samburu.jpg" />
-
-      {/* Twitter */}
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:url" content="https://phylis.me/blog/SamburuGirls" />
-      <meta name="twitter:title" content="What is the Cost of Education for a Samburu Girl?" />
-      <meta name="twitter:description" content="Stories from Samburu Girls Foundation, where rescued girls rebuild their futures through education." />
-      <meta name="twitter:image" content="https://phylis.me/assets/samburu.jpg" />
-    </Helmet>
 
     <div className="max-w-5xl mx-auto p-5 bg-[#f6f4ef] mt-5 mb-20 rounded-lg shadow-lg">
       <h1 className="text-3xl font-bold mb-4">What is the Cost of Education for a Samburu Girl?
@@ -467,7 +447,6 @@ export const SamburuGirls = () => (
         </a>
       </p>
     </div>
-  </>
     </BlogLayout>
 
 );
@@ -1104,4 +1083,67 @@ the triceps of the devil and keep running.”
     </BlogLayout>
 
 
+);
+
+export const TheGirlWithTheLoudingVoice = () => (
+  <BlogLayout>
+    <div className="max-w-5xl mx-auto p-5 bg-[#f6f4ef] mt-5 mb-20 rounded-lg shadow-lg">
+      <h1 className="text-3xl font-bold mb-4">The Girl with the Louding Voice</h1>
+      <hr className="border-2 border-gray-300" />
+      <div className="text-lg mt-4 text-gray-600 space-y-7">
+        <p>
+          Ever since I finished the book last Sunday, I’ve been debating whether or not to write this recap.
+          And I almost didn’t for two reasons. The first is that, unlike the other books I’ve read and written
+          recaps on, the themes in this one felt a little more personal. Writing about them would mean sharing
+          why they resonated with me, which, in turn, would mean putting some of my personal ‘business’ out
+          there, and I wasn’t sure I wanted to do that. The second reason – oh wait, I’m realising that was
+          my only reason. Weird, because I thought I had two legit reasons.
+        </p>
+        <p>
+          Anyway, I decided to write the recap because I made a promise to myself to be more intentional about
+          my reads and to write a recap for every book I finish. That way, I can better internalise what I’ve
+          read, and each book becomes a little more ingrained in my memory rather than just being another book I read.
+        </p>
+        <p>
+          To give you some context, I’ve been reading <em>Maame</em> by Jessica George, which is currently my
+          slow read. In the meantime, I was catching up with a friend who mentioned that she had a book she’d
+          been struggling to read because of the Pidgin, and I was like, give it to me! And so she did, and I
+          almost immediately started reading it. It has quite a sad start, but I actually liked it from the get-go.
+        </p>
+        <p>
+          The story follows Adunni, whose mum has just passed away. Her dad wants to marry her off, and she
+          ends up getting married despite her desire to continue going to school. What follows is a series of
+          painful events, and every time I thought the author couldn’t make the plot any more interesting,
+          she somehow did and it kept me engrossed all the way through.
+        </p>
+        <p>
+          Now, coming back to why I was hesitant about writing this recap – at some point, I began to see
+          parts of myself in Adunni, particularly in how determined she remained despite all the curveballs
+          life threw at her, while still managing to be so witty and funny (I don’t consider myself funny
+          though, quite the contrary). In some of the other characters, I could also recognise people who
+          are in my life or have played a role in it.
+        </p>
+        <p>
+          Perhaps one of the biggest things the book made me realise is how much I’ve lost my flair for
+          taking risks and dreaming beyond what’s available to me. Somewhere along the way, I stopped
+          pursuing some of the things I once wanted for myself. Ever since I finished the book, I’ve been
+          more intentional about revisiting those aspirations and pursuing the things I’ve been putting off.
+        </p>
+        <p>
+          It also reminded me of the importance of being intentional about helping others. As I’m writing
+          this, I’m reminded of{" "}
+          <a
+            className="underline"
+            href="https://www.youtube.com/watch?v=7jhVMMFWtJ8&list=RD7jhVMMFWtJ8&start_radio=1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            this song
+          </a>{" "}
+          that I used to really love when I was younger because it reminded me to help others and to be
+          intentional about doing so.
+        </p>
+      </div>
+    </div>
+  </BlogLayout>
 );

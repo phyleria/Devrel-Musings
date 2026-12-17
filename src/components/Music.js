@@ -41,8 +41,8 @@ const Musings = () => {
             <nav>
               <ul className="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-14 text-lg w-full md:w-auto md:ml-10">
                 <li>
-                  <a href="/devrel" className="hover:text-gray-600">
-                    Learnings from DevRel
+                  <a href="/fintech" className="hover:text-gray-600">
+                    Moving Thoughts on Fintech
                   </a>
                 </li>
                 <li>

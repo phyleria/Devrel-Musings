@@ -1,22 +1,30 @@
 import React from "react";
-import { BrowserRouter as Router, Route, Routes, Navigate } from "react-router-dom";
+import { BrowserRouter as Router, Route, Routes, Navigate, useLocation } from "react-router-dom";
 import Home from "./components/Home";
 import ArticlesGrid from "./components/ArticlesGrid";
-import Devrel from "./components/Devrel";
+import Fintech from "./components/Fintech";
 import Musings from "./components/Musings";
 import Music from "./components/Music";
 import Reads from "./components/Reads";
 
 
-import { FaithChanges, DX, OF, SamburuGirls, There, Firsts, IteratingDX, Who, Prayed, Homegoing, Julie, WhatDoesFeelingAliveMean, ThingsFallApart, EveryDayIsForTheThief, GodKnowsWhatHeIsDoingLikeMad, FrontierMadness } from "./components/BlogPosts";
+import { FaithChanges, DX, OF, SamburuGirls, There, Firsts, IteratingDX, Who, Prayed, Homegoing, Julie, WhatDoesFeelingAliveMean, ThingsFallApart, EveryDayIsForTheThief, GodKnowsWhatHeIsDoingLikeMad, TheGirlWithTheLoudingVoice, FrontierMadness } from "./components/BlogPosts";
+
+const { PageHead } = require("./PageHead");
+
+function RouteHead() {
+  const { pathname } = useLocation();
+  return <PageHead pathname={pathname} />;
+}
 
 function App() {
   return (
     <Router>
+      <RouteHead />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/ArticlesGrid" element={<ArticlesGrid />} />
-        <Route path="/devrel" element={<Devrel />} />
+        <Route path="/fintech" element={<Fintech />} />
         <Route path="/Musings" element={<Musings />} />
         <Route path="/Music" element={<Music />} />
         <Route path="/Reads" element={<Reads />} />
@@ -26,6 +34,7 @@ function App() {
         <Route path="/blog/IteratingDX" element={<IteratingDX />} />
         <Route path="/blog/faith-changes" element={<FaithChanges />} />
 <Route path="/blog/what-is-the-cost-of-education-for-a-samburu-girl" element={<SamburuGirls />} />
+<Route path="/blog/SamburuGirls" element={<Navigate to="/blog/what-is-the-cost-of-education-for-a-samburu-girl" replace />} />
 <Route path="/blog/im-there-the-story-behind-the-song" element={<There />} />
 <Route path="/blog/firsts-a-2024-recap" element={<Firsts />} />
 <Route path="/blog/who-decides-what-gets-funded-in-africa" element={<Who />} />
@@ -42,6 +51,7 @@ function App() {
 <Route path="/reads/things-fall-apart" element={<ThingsFallApart />} />
 <Route path="/reads/every-day-is-for-the-thief" element={<EveryDayIsForTheThief />} />
 <Route path="/reads/frontier-madness" element={<FrontierMadness />} />
+<Route path="/reads/the-girl-with-the-louding-voice" element={<TheGirlWithTheLoudingVoice />} />
 
 
       </Routes>

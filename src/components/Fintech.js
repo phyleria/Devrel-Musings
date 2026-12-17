@@ -24,9 +24,9 @@ const articles = [
   },
 ];
 
-const Devrel = () => {
+const Fintech = () => {
   return (
-    <div className="devrel">
+    <div className="fintech">
       <div className="max-w-5xl mx-auto p-5 bg-[#f6f4ef] mt-5 mb-20 rounded-lg shadow-lg">
         {" "}
         <header className="flex flex-wrap justify-between items-center mb-10 p-5">
@@ -37,8 +37,8 @@ const Devrel = () => {
             <nav>
               <ul className="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-14 text-lg w-full md:w-auto md:ml-10">
                 <li>
-                  <a href="/devrel" className="hover:text-gray-600">
-                    Learnings from DevRel
+                  <a href="/fintech" className="hover:text-gray-600">
+                    Moving Thoughts on Fintech
                   </a>
                 </li>
                 <li>
@@ -61,9 +61,8 @@ const Devrel = () => {
             </a>
         </header>
         <section className="p-6 rounded-lg shadow-md mb-10">
-          <p className="text-lg mt-4 text-gray-600">
-            This is a curation of blogs where I share the things I'm learning in
-            my DevRel career.{" "}
+          <p className="text-m mt-4 text-gray-600">
+            Here, I share what I’m learning about fintech, drawing from my work, conversations and research across the industry.{" "}
           </p>
         </section>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
@@ -93,4 +92,4 @@ const Devrel = () => {
   );
 };
 
-export default Devrel;
+export default Fintech;

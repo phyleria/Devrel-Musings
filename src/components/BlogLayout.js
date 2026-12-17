@@ -7,7 +7,7 @@ const BlogLayout = ({ children }) => {
       <nav className="flex items-center justify-between py-4 mb-2">
         <Link to="/" className="text-xl font-bold">Me</Link>
         <div className="flex gap-6 text-sm text-gray-600">
-          <Link to="/devrel" className="hover:text-black">DevRel</Link>
+          <Link to="/fintech" className="hover:text-black">Fintech</Link>
           <Link to="/Musings" className="hover:text-black">Musings</Link>
           <Link to="/Music" className="hover:text-black">Music</Link>
           <Link to="/Reads" className="hover:text-black">Reads</Link>
