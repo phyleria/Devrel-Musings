@@ -101,31 +101,31 @@
   "/reads/homegoing": {
     "title": "Homegoing",
     "description": "Reading Yaa Gyasi’s Homegoing made me question what I know about history and sit with different versions of the same story.",
-    "image": "/share/homegoing.jpg",
+    "image": "/covers/homegoing.jpg",
     "article": true
   },
   "/reads/things-fall-apart": {
     "title": "Things Fall Apart",
     "description": "My reflections on Chinua Achebe’s Things Fall Apart, Okonkwo and the changes that come to Umuofia.",
-    "image": "/share/things-fall-apart.jpg",
+    "image": "/covers/things-fall-apart.jpg",
     "article": true
   },
   "/reads/every-day-is-for-the-thief": {
     "title": "Every Day is for the Thief",
     "description": "Teju Cole’s portrait of Lagos took me back to childhood reading and made me think about the cost of refusing to take part in corruption.",
-    "image": "/share/every-day-is-for-the-thief.jpg",
+    "image": "/covers/every-day-is-for-the-thief.jpg",
     "article": true
   },
   "/reads/frontier-madness": {
     "title": "Frontier Madness",
     "description": "Reading PK Ngunyi’s Frontier Madness, I tried to trace the threads connecting the Nyandarua Mountains, colonialism and the idea of paradise.",
-    "image": "/share/frontier-madness.jpg",
+    "image": "/covers/frontier-madness.jpg",
     "article": true
   },
   "/reads/the-girl-with-the-louding-voice": {
     "title": "The Girl with the Louding Voice",
     "description": "Adunni’s determination in Abi Daré’s novel made me revisit the dreams I’d put on hold and think about how I show up for others.",
-    "image": "/share/the-girl-with-the-louding-voice.jpg",
+    "image": "/covers/the-girl-with-the-louding-voice.jpg",
     "article": true
   },
   "/blog/my-learnings-and-strategies-in-building-better-developer-experience": {

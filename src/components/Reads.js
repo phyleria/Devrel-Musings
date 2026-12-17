@@ -1,20 +1,19 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../App.css";
+import pages from "../pages.json";
 
 const books = [
   {
     title: "Homegoing",
     author: "Yaa Gyasi",
     rating: 4,
-    image: process.env.PUBLIC_URL + "/assets/Homegoing.jpeg",
     url: "/reads/homegoing",
   },
   {
     title: "Things Fall Apart",
     author: "Chinua Achebe",
     rating: 3,
-    image: process.env.PUBLIC_URL + "/assets/Things Fall Apart.jpeg",
     url: "/reads/things-fall-apart",
   },
 
@@ -22,21 +21,18 @@ const books = [
     title: "Every Day is for the Thief",
     author: "Teju Cole",
     rating: 4,
-    image: process.env.PUBLIC_URL + "/assets/Everyday is for the thief.jpg",
     url: "/reads/every-day-is-for-the-thief",
   },
   {
     title: "Frontier Madness",
     author: "PK Ngunyi",
     rating: 5,
-    image: process.env.PUBLIC_URL + "/assets/Frontiermadness.png",
     url: "/reads/frontier-madness",
   },
   {
     title: "The Girl with the Louding Voice",
     author: "Abi Daré",
     rating: 3,
-    image: process.env.PUBLIC_URL + "/assets/TheGirlWithTheLoudingVoice.jpg",
     url: "/reads/the-girl-with-the-louding-voice",
   },
 ];
@@ -98,25 +94,24 @@ const Reads = () => {
           </p>
         </section>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
-          {books.map((book, index) => (
-            <div
-              key={index}
-              className="border rounded-lg overflow-hidden shadow-lg"
+        <div className="grid grid-cols-1 divide-y divide-[var(--line)] sm:mx-6">
+          {books.map((book) => (
+            <Link
+              key={book.url}
+              to={book.url}
+              className="flex items-center gap-4 sm:gap-7 py-5 first:pt-0"
             >
-              <Link to={book.url}>
-                <img
-                  src={book.image}
-                  alt={book.title}
-                  className="w-full h-48 object-cover"
-                />
-              </Link>
-              <div className="p-4 bg-[#f6f4ef]">
-                <h3 className="font-bold text-lg">{book.title}</h3>
+              <img
+                src={process.env.PUBLIC_URL + pages[book.url].image}
+                alt=""
+                className="block w-20 sm:w-24 h-auto shrink-0 drop-shadow-sm"
+              />
+              <div className="min-w-0">
+                <h3 className="font-bold text-[15px] sm:text-lg leading-tight mb-1">{book.title}</h3>
                 <p className="text-sm text-gray-500">{book.author}</p>
                 <Rating value={book.rating} />
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>
