@@ -13,7 +13,7 @@ for (const [path, page] of Object.entries(pages)) {
 function PageHead({ pathname }) {
   const path = routes.get(pathname.replace(/\/$/, "").toLowerCase()) || "/";
   const page = pages[path];
-  const origin = process.env.REACT_APP_SITE_URL || "https://phylis-atieno.vercel.app";
+  const origin = process.env.REACT_APP_SITE_URL || "https://phylis.vercel.app";
   const url = new URL(path, origin).href;
   const image = new URL(page.shareImage || page.image, origin).href;
   const title = path === "/" ? page.title : page.title + " | Phylis Atieno";
