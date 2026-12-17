@@ -1091,6 +1091,7 @@ export const TheGirlWithTheLoudingVoice = () => (
       <h1 className="text-3xl font-bold mb-4">The Girl with the Louding Voice</h1>
       <hr className="border-2 border-gray-300" />
       <div className="text-lg mt-4 text-gray-600 space-y-7">
+        <p><strong>16th December 2026</strong></p>
         <p>
           Ever since I finished the book last Sunday, I’ve been debating whether or not to write this recap.
           And I almost didn’t for two reasons. The first is that, unlike the other books I’ve read and written
@@ -1151,6 +1152,7 @@ export const TheGirlWithTheLoudingVoice = () => (
           that I can openly talk about – one that is currently still in the works.
         </p>
         <p>So till then? :)</p>
+        <p><strong>17th December 2026</strong></p>
         <p>
           <strong>Bonus:</strong> So, I just got off a one-on-one with my managing partner, and at some
           point, I was showing her examples of the kinds of books I’ve been reading lately. As it happened,
