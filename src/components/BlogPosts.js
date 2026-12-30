@@ -1191,8 +1191,8 @@ export const Maame = () => (
           life before and after his death.
         </p>
         <p>
-          When I started reading Maame, I didn’t want it to end because it felt like I was reading bits of
-          my own life through hers. I’ll also be turning 25 next year, and I still feel inexperienced in
+          When I started reading <em>Maame</em>, I didn’t want it to end because it felt like I was reading bits of
+          my own life through hers. Much like Maddie, I still feel inexperienced in
           many areas of my life – you know, the things most young people my age seem to have experienced
           by now. I’ve often wondered whether I’m somewhat of a bore and whether that comes through in my
           conversations with people. So imagine what a pleasant surprise it was to realise that I could
