@@ -1180,51 +1180,64 @@ export const Maame = () => (
       <div className="text-lg mt-4 text-gray-600 space-y-7">
         <p>
           I’ve officially crossed my ‘six books read’ mark for the year, and this is the last one.
-          Couldn’t be any happier because it felt like a more than worthy book to end with.
         </p>
         <p>
-          To be honest, this is the second version of my recap. The first felt a bit too personal to
-          put out there (I still have an image to uphold, hehe). Or has the book influenced me that much?
+          I’ve written two versions of this recap but couldn’t settle on either because neither felt quite
+          right. They say third time’s the charm, so this might just be it.
         </p>
         <p>
-          Maddie is 25, and perhaps reading about her life just as I’m approaching that age myself made
-          the book all the more interesting. Much of her early adulthood has been spent taking care of
-          her father, and when she finally gets the opportunity to live a little for herself, she finds
-          that there’s so much about life she’s yet to experience.
+          To give you some context, the main character is Maddie, and she’s 25. She’s spent much of her
+          early adulthood taking care of her father, who has Parkinson’s disease. The book follows her
+          life before and after his death.
         </p>
         <p>
-          While the circumstances of our lives are different, I could understand what it meant to grow
-          up quite early in some respects and still feel very inexperienced in others. It’s somewhat
-          ironic to be perfectly capable of taking care of yourself and yet find yourself completely
-          clueless when it comes to some of the ordinary experiences of being young.
+          When I started reading Maame, I didn’t want it to end because it felt like I was reading bits of
+          my own life through hers. I’ll also be turning 25 next year, and I still feel inexperienced in
+          many areas of my life – you know, the things most young people my age seem to have experienced
+          by now. I’ve often wondered whether I’m somewhat of a bore and whether that comes through in my
+          conversations with people. So imagine what a pleasant surprise it was to realise that I could
+          finally relate to someone, even if she was fictional.
         </p>
         <p>
-          I particularly loved how the author wrote about family - I think growing older introduces a
-          different dynamic to our relationships with our parents and even our siblings. You begin to
-          form your own opinions and develop a way of life that may be unfamiliar to them. Naturally,
-          this can create tension in the way we relate to one another, but there’s some comfort in
-          knowing that, beneath it all, there is still love. And perhaps that’s what we usually bank
-          on as we try our best to overlook the frustrations that come with growing into our own person,
-          both for ourselves and for the people who have known us all our lives.
+          It’s quite interesting that my last book of the year also happens to be my favourite. Although I
+          do want to clarify that I loved where Maddie’s story took her and not necessarily the journey,
+          hehe. There were times when I was frustrated with her, times when I cried for her, and others
+          when I wished she had done better. But in the end, I was more than happy for her.
         </p>
         <p>
-          I also liked that the author didn’t try to make Maddie particularly admirable in every instance.
-          There were times when I wished she had done better, times when I understood her decisions,
-          and others when I was simply rooting for her.
+          Two of the themes that Jessica George explored particularly well, and that I loved, were family
+          and friendship. One of the things I’m coming to realise, or perhaps something I realised a long
+          time ago and am only now circling back to work on, is that ‘people truly are the whole point’.
+          Because when I think about what brings me joy in my day-to-day life, much of it comes down to
+          the conversations and seemingly insignificant moments I get to share with people.
         </p>
         <p>
-          I laughed so much and cried so much as well - It’s a very funny book, and at times, while
-          reading it, I wished I were Maddie and could be as witty as she is. I also guess that if
-          you’re a crier, then you’ll most definitely cry with this book.
+          And this book reminded me of that in a really lovely way.
         </p>
         <p>
-          I’ve often struggled to find people whose experiences of growing up closely resemble mine,
-          and I certainly wasn’t expecting to find some of those similarities in a fictional character.
-          It’s quite something to have a stranger put into words feelings and experiences you’ve never
-          quite known how to articulate yourself.
+          I’m currently back home with my mum, and with every passing year, it’s becoming clearer how much
+          growing older is changing my relationships with her and my siblings. I now have my own opinions
+          and have developed a way of life that may be unfamiliar to them. Naturally, this creates some
+          tension, and coming home gets a little more difficult each time. But I try as much as I can to
+          look beyond those frustrations because I know that at the base of it all, there’s love, and
+          that’s what I bank on.
         </p>
-        <p>I would read this book again and again. Such beautiful storytelling, and did I mention the rawness?</p>
-        <p>Absolutely magnificent!</p>
+        <p>
+          If people truly are the whole point, then I want to put a little more effort into nurturing the
+          relationships I have, even as I continue to grow into my own person. Because if not, then what’s
+          the point, really?
+        </p>
+        <p>
+          I laughed so much reading this book, and at times, I wished I could be as witty as Maddie. I
+          cried quite a bit too, but I guess if you’re a crier like me, you most definitely will with this
+          book.
+        </p>
+        <p>
+          I would read it again and again. Such beautiful storytelling, and did I mention the rawness?
+        </p>
+        <p>
+          Absolutely magnificent!
+        </p>
       </div>
     </div>
   </BlogLayout>
