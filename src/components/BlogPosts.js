@@ -1227,6 +1227,7 @@ export const Maame = () => (
           relationships I have, even as I continue to grow into my own person. Because if not, then what’s
           the point, really?
         </p>
+        <hr className="mx-auto w-1/3" style={{ borderTop: "3px dotted var(--rust)" }} />
         <p>
           I laughed so much reading this book, and at times, I wished I could be as witty as Maddie. I
           cried quite a bit too, but I guess if you’re a crier like me, you most definitely will with this
