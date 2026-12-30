@@ -1179,7 +1179,7 @@ export const Maame = () => (
       <hr className="border-2 border-gray-300" />
       <div className="text-lg mt-4 text-gray-600 space-y-7">
         <p>
-          <strong>I’ve officially hit my ‘six books read’ mark for the year, and this is the sixth and final one.</strong>
+          I’ve officially hit my ‘six books read’ mark for the year, and this is the sixth and final one.
         </p>
         <p>
           I’ve written two versions of this recap but couldn’t settle on either because neither felt quite
@@ -1239,6 +1239,7 @@ export const Maame = () => (
         <p>
           Absolutely magnificent!
         </p>
+        <p>xx</p>
       </div>
     </div>
   </BlogLayout>
