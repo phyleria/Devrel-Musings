@@ -1179,7 +1179,7 @@ export const Maame = () => (
       <hr className="border-2 border-gray-300" />
       <div className="text-lg mt-4 text-gray-600 space-y-7">
         <p>
-          I’ve officially crossed my ‘six books read’ mark for the year, and this is the last one.
+          <strong>I’ve officially hit my ‘six books read’ mark for the year, and this is the sixth and final one.</strong>
         </p>
         <p>
           I’ve written two versions of this recap but couldn’t settle on either because neither felt quite
@@ -1216,7 +1216,7 @@ export const Maame = () => (
         </p>
         <p>
           I’m currently back home with my mum, and with every passing year, it’s becoming clearer how much
-          growing older is changing my relationships with her and my siblings. I now have my own opinions
+          growing older is changing my relationship with her and my siblings. I now have my own opinions
           and have developed a way of life that may be unfamiliar to them. Naturally, this creates some
           tension, and coming home gets a little more difficult each time. But I try as much as I can to
           look beyond those frustrations because I know that at the base of it all, there’s love, and
