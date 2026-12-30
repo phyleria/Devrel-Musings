@@ -8,7 +8,7 @@ import Music from "./components/Music";
 import Reads from "./components/Reads";
 
 
-import { FaithChanges, DX, OF, SamburuGirls, There, Firsts, IteratingDX, Who, Prayed, Homegoing, Julie, WhatDoesFeelingAliveMean, ThingsFallApart, EveryDayIsForTheThief, GodKnowsWhatHeIsDoingLikeMad, TheGirlWithTheLoudingVoice, FrontierMadness } from "./components/BlogPosts";
+import { FaithChanges, DX, OF, SamburuGirls, There, Firsts, IteratingDX, Who, Prayed, Homegoing, Julie, WhatDoesFeelingAliveMean, ThingsFallApart, EveryDayIsForTheThief, GodKnowsWhatHeIsDoingLikeMad, TheGirlWithTheLoudingVoice, Maame, FrontierMadness } from "./components/BlogPosts";
 
 const { PageHead } = require("./PageHead");
 
@@ -52,6 +52,7 @@ function App() {
 <Route path="/reads/every-day-is-for-the-thief" element={<EveryDayIsForTheThief />} />
 <Route path="/reads/frontier-madness" element={<FrontierMadness />} />
 <Route path="/reads/the-girl-with-the-louding-voice" element={<TheGirlWithTheLoudingVoice />} />
+<Route path="/reads/maame" element={<Maame />} />
 
 
       </Routes>

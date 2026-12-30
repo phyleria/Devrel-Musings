@@ -35,6 +35,12 @@ const books = [
     rating: 3,
     url: "/reads/the-girl-with-the-louding-voice",
   },
+  {
+    title: "Maame",
+    author: "Jessica George",
+    rating: 5,
+    url: "/reads/maame",
+  },
 ];
 
 function Rating({ value }) {

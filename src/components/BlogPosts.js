@@ -1171,3 +1171,61 @@ export const TheGirlWithTheLoudingVoice = () => (
     </div>
   </BlogLayout>
 );
+
+export const Maame = () => (
+  <BlogLayout>
+    <div className="max-w-5xl mx-auto p-5 bg-[#f6f4ef] mt-5 mb-20 rounded-lg shadow-lg">
+      <h1 className="text-3xl font-bold mb-4">Maame</h1>
+      <hr className="border-2 border-gray-300" />
+      <div className="text-lg mt-4 text-gray-600 space-y-7">
+        <p>
+          I’ve officially crossed my ‘six books read’ mark for the year, and this is the last one.
+          Couldn’t be any happier because it felt like a more than worthy book to end with.
+        </p>
+        <p>
+          To be honest, this is the second version of my recap. The first felt a bit too personal to
+          put out there (I still have an image to uphold, hehe). Or has the book influenced me that much?
+        </p>
+        <p>
+          Maddie is 25, and perhaps reading about her life just as I’m approaching that age myself made
+          the book all the more interesting. Much of her early adulthood has been spent taking care of
+          her father, and when she finally gets the opportunity to live a little for herself, she finds
+          that there’s so much about life she’s yet to experience.
+        </p>
+        <p>
+          While the circumstances of our lives are different, I could understand what it meant to grow
+          up quite early in some respects and still feel very inexperienced in others. It’s somewhat
+          ironic to be perfectly capable of taking care of yourself and yet find yourself completely
+          clueless when it comes to some of the ordinary experiences of being young.
+        </p>
+        <p>
+          I particularly loved how the author wrote about family - I think growing older introduces a
+          different dynamic to our relationships with our parents and even our siblings. You begin to
+          form your own opinions and develop a way of life that may be unfamiliar to them. Naturally,
+          this can create tension in the way we relate to one another, but there’s some comfort in
+          knowing that, beneath it all, there is still love. And perhaps that’s what we usually bank
+          on as we try our best to overlook the frustrations that come with growing into our own person,
+          both for ourselves and for the people who have known us all our lives.
+        </p>
+        <p>
+          I also liked that the author didn’t try to make Maddie particularly admirable in every instance.
+          There were times when I wished she had done better, times when I understood her decisions,
+          and others when I was simply rooting for her.
+        </p>
+        <p>
+          I laughed so much and cried so much as well - It’s a very funny book, and at times, while
+          reading it, I wished I were Maddie and could be as witty as she is. I also guess that if
+          you’re a crier, then you’ll most definitely cry with this book.
+        </p>
+        <p>
+          I’ve often struggled to find people whose experiences of growing up closely resemble mine,
+          and I certainly wasn’t expecting to find some of those similarities in a fictional character.
+          It’s quite something to have a stranger put into words feelings and experiences you’ve never
+          quite known how to articulate yourself.
+        </p>
+        <p>I would read this book again and again. Such beautiful storytelling, and did I mention the rawness?</p>
+        <p>Absolutely magnificent!</p>
+      </div>
+    </div>
+  </BlogLayout>
+);

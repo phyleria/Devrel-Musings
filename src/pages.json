@@ -133,6 +133,12 @@
     "article": true,
     "shareImage": "/share/reads/the-girl-with-the-louding-voice.jpg"
   },
+  "/reads/maame": {
+    "title": "Maame",
+    "image": "/covers/maame.jpg",
+    "article": true,
+    "shareImage": "/share/reads/maame.jpg"
+  },
   "/blog/my-learnings-and-strategies-in-building-better-developer-experience": {
     "title": "My Learnings and Strategies in Building Better Developer Experience",
     "description": "What I learnt working in developer relations and how I approach making products easier for developers to use.",
